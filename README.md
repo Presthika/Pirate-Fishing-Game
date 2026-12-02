@@ -6,6 +6,8 @@ Players use magnetic fishing rods to catch fish off a spinning ocean disk and dr
 
 **Results:** 76 children played 90 rounds at the museum.
 
+<img src="images/finished-game.jpg" width="500">
+
 ## Hardware
 
 | Component | Pico pin | Power |
@@ -18,6 +20,12 @@ Players use magnetic fishing rods to catch fish off a spinning ocean disk and dr
 
 All grounds tie to a shared ground rail.
 
+<p>
+<img src="images/wiring-prototype.jpg" width="320">
+<img src="images/wiring-final.jpg" width="320">
+<img src="images/pico-and-lcd.jpg" width="320">
+</p>
+
 ## How the code works
 
 All the code is in [`main.py`](main.py), written in MicroPython.
@@ -26,10 +34,14 @@ All the code is in [`main.py`](main.py), written in MicroPython.
 - **Countdown:** a hardware timer interrupt fires every second to update the 2-minute countdown, so the timer stays accurate (within ±1 s) while the main loop handles the sensor.
 - **Game over:** when time runs out, the servo stops, the IR transmitter turns off, and the LCD shows the final score. The auto-stop worked in 10 out of 10 test trials.
 
+<img src="images/code-flowchart.jpg" width="450">
+
 ## Physical build
 
 - Enclosure laser cut from MDF, designed in AutoCAD
 - The 3 ft spinning ocean disk was too big for the laser cutter's 2 ft bed, so it was cut by hand in two halves
+
+<img src="images/autocad-layout.jpg" width="450">
 
 ## Debugging
 
